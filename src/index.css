@@ -1,0 +1,89 @@
+
+    
+.navbar { width: 100%; 
+    background: white; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+ }
+    
+.container {
+     max-width: 1200px; 
+     margin: auto; 
+     padding: 15px; 
+     display: flex; 
+     justify-content: space-between; 
+     align-items: center; 
+    }
+    
+.logo { font-size: 20px; 
+    font-weight: bold; 
+}
+    
+.menu { display: flex; 
+    gap: 20px; 
+    list-style: none; 
+}
+    
+.menu li { 
+    cursor: pointer;
+ }
+    
+.menu-icon {
+     display: none; 
+    font-size: 24px; 
+    cursor: pointer;
+ }
+    
+.mobile-menu { 
+    display: none; 
+    padding: 10px 15px; 
+}
+
+.notfound-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+  }
+  
+  .notfound-img {
+    width: 300px;
+    max-width: 90%;
+  }
+
+  .servicecontainer{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 4px;
+  }
+
+  .nav2{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 5px;
+  }
+  .nav2 button{
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    
+  }
+    
+@media (max-width: 768px) { 
+    .menu { 
+        display: none;
+     }
+    
+.menu-icon { 
+    display: block; 
+}
+    
+.mobile-menu {
+     display: block;
+ } 
+}
